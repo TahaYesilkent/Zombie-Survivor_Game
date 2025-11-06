@@ -8,7 +8,7 @@ TerrainLayer:
   m_PrefabAsset: {fileID: 0}
   m_Name: Grass_B_TerrainLayer
   m_DiffuseTexture: {fileID: 2800000, guid: e318f31bebce62d48a648da3f8ba56c9, type: 3}
-  m_NormalMapTexture: {fileID: 2800000, guid: 20e5036a7508c01479cdb7338b1c86cc, type: 3}
+  m_NormalMapTexture: {fileID: 2800000, guid: 5ac60e8e8739b1f4daeb70e1c662df49, type: 3}
   m_MaskMapTexture: {fileID: 2800000, guid: 0f48eac8617d0de4cbc056e1734e798b, type: 3}
   m_TileSize: {x: 100, y: 100}
   m_TileOffset: {x: 0, y: 0}
