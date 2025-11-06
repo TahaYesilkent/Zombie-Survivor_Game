@@ -63,6 +63,20 @@ public class Player_Control : MonoBehaviour
         }
     }
 
+
+    public void TakeDamage(float amount)
+    {
+        healthValue -= amount;
+        healthValue = Mathf.Clamp(healthValue, 0, 100);
+
+        float x = healthValue / 100;
+        healthImage.fillAmount = x;
+        healthImage.color = Color.Lerp(Color.red, Color.green, x);
+
+        Debug.Log("Oyuncu hasar aldý! Kalan can: " + healthValue);
+    }
+
+
     private void OnTriggerEnter(Collider other)
     {
         if (other.gameObject.tag.Equals("Heart"))

@@ -22,6 +22,9 @@ public class DayNightSound : MonoBehaviour
             return;
         }
 
+        
+        audioSource.volume = 0.5f;
+
         if (sunTransform == null)
         {
             Debug.LogError("Sun Transform atanmadı!");
@@ -31,6 +34,7 @@ public class DayNightSound : MonoBehaviour
         // Başlangıç durumunu ayarla
         CheckAndSetInitialState();
     }
+
 
     void Update()
     {
@@ -43,14 +47,14 @@ public class DayNightSound : MonoBehaviour
             // Gece → Gündüz
             PlaySound(dayTimeSound);
             isDay = true;
-            Debug.Log("🌞 GÜNDÜZ BAŞLADI");
+            Debug.Log(" GÜNDÜZ BAŞLADI");
         }
         else if (yPos <= rotationCenter.y && isDay)
         {
             // Gündüz → Gece
             PlaySound(nightTimeSound);
             isDay = false;
-            Debug.Log("🌙 GECE BAŞLADI");
+            Debug.Log(" GECE BAŞLADI");
         }
     }
 

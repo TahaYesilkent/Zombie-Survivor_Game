@@ -56,6 +56,30 @@ PrefabInstance:
       propertyPath: Loop
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 136736408472674796, guid: e5f163c62e26d9a4daaf426dcf5b50be, type: 3}
+      propertyPath: m_Height
+      value: 2.6496315
+      objectReference: {fileID: 0}
+    - target: {fileID: 136736408472674796, guid: e5f163c62e26d9a4daaf426dcf5b50be, type: 3}
+      propertyPath: m_Radius
+      value: 1.2938385
+      objectReference: {fileID: 0}
+    - target: {fileID: 136736408472674796, guid: e5f163c62e26d9a4daaf426dcf5b50be, type: 3}
+      propertyPath: m_Center.x
+      value: 0.16418457
+      objectReference: {fileID: 0}
+    - target: {fileID: 136736408472674796, guid: e5f163c62e26d9a4daaf426dcf5b50be, type: 3}
+      propertyPath: m_Center.y
+      value: 1.3084888
+      objectReference: {fileID: 0}
+    - target: {fileID: 136736408472674796, guid: e5f163c62e26d9a4daaf426dcf5b50be, type: 3}
+      propertyPath: m_Center.z
+      value: 0.62965393
+      objectReference: {fileID: 0}
+    - target: {fileID: 136736408472674796, guid: e5f163c62e26d9a4daaf426dcf5b50be, type: 3}
+      propertyPath: m_IsTrigger
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4825580315907566962, guid: e5f163c62e26d9a4daaf426dcf5b50be, type: 3}
       propertyPath: heart
       value: 
